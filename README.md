@@ -1,3 +1,37 @@
 # Buildium training handbook
+Training handbook in progress. Each lesson states what was verified in the Buildium trial.
 
-A screenshot-based guide for rental property staff, using only sanitized trial examples.
+## Start here
+[Lesson 1: Find a lease and run Rent Roll](lessons/01-navigation-and-rent-roll.md) is verified in the trial. The modules below are planned unless marked verified. The [trial menu inventory](authoring/trial-menu-inventory.json) records submenu labels; it does not mark those actions as tested.
+[Lesson 2: Find the bank register and review reconciliation history](lessons/02-banking-and-reconciliation.md) covers read-only banking navigation.
+
+Work through the lessons in order. Practice only in the training account. The same fictional rental, lease, resident and vendor will carry through the exercises so you can follow a transaction from the lease ledger through month-end reporting.
+
+| Module | Practice outcome |
+| --- | --- |
+| 1. First login and navigation | Find a rental, unit, resident, lease, ledger and task; recognize what your role can access. |
+| 2. Rental records and leases | Follow property → unit → lease → resident; rehearse move-in, renewal, transfers where available, and move-out. |
+| 3. Leasing and applications | Follow vacancy → listing → applicant → approved lease. Preview screening, syndication and e-signing without initiating them. |
+| 4. Daily accounting | Distinguish a charge, a payment, a bank deposit, a credit, and a reversal. Follow each transaction to the correct ledger. |
+| 5. Payables and owner accounting | Review vendor bills, expenses, invoice evidence, management fees and owner statements. Distinguish preparing a payment from releasing funds. |
+| 6. Banking and month-end | Match ledger activity to a mock statement, explain unmatched items, and verify the reconciliation difference. Review security deposits and trust balances. |
+| 7. Maintenance and tasks | Turn a request into a work order, assign the right person, document work, and verify closeout. |
+| 8. Communications | Draft and preview a resident or owner message; verify audience, property, attachments, and any notification side effects. |
+| 9. Reports | Run the selected reports for one property and explain what each answers and how filters affect it. |
+| 10. Settings and permissions | Find users, access controls, portal settings and integrations. Understand when to stop and ask a supervisor. |
+| 11. Final practice | Walk through a resident payment, a maintenance request and the month-end review without assistance. |
+
+## First walkthrough: follow a rent payment
+Use a fictional lease with a $1,200 rent charge and a $750 offline payment. The expected unpaid balance is $450 before any fees or other entries. Find the lease, confirm who and what the charge belongs to, inspect the payment and its allocation, then compare the lease balance with the delinquency report for the same as-of date. Finish by explaining why recording a payment is different from recording a bank deposit. Use existing sample records for the initial capture; no bank connection or money movement is required.
+
+## Reports to teach
+- **Rent Roll** and **Leases Ending:** which leases and rents are on record, and which terms need review?
+- **Delinquent Tenants** and the **lease ledger:** who has a balance, and which individual entries explain it?
+- **Income Statement** and **Balance Sheet:** what happened during a period, and what are the balances as of a date? Check the accounting basis before comparing.
+- **General Ledger** and **Bank Reconciliation:** what makes up a reported balance, and which transactions were matched to the bank statement?
+- **Rental Owner Statement:** what happened to the owner's funds for the statement period?
+
+## References
+- [Buildium Academy](https://www.buildium.com/support/academy/)
+- [Buildium rental reports list](https://help.buildium.com/hc/s/article/Reports-available-for-batched-reporting)
+- [Buildium's guide to manual reconciliation](https://help.buildium.com/hc/s/article/Reconciling-a-bank-account-manually)

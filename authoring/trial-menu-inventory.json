@@ -1,0 +1,92 @@
+{
+  "Rentals": [
+    "Properties",
+    "Rent roll",
+    "Tenants",
+    "Rental owners",
+    "Outstanding balances"
+  ],
+  "Leasing": [
+    "Listings",
+    "Pipeline",
+    "Prospects",
+    "Applicants",
+    "Draft leases",
+    "Lease renewals",
+    "Leasing"
+  ],
+  "Accounting": [
+    "Financials",
+    "General ledger",
+    "Banking",
+    "Bills",
+    "Recurring transactions",
+    "EFT approvals",
+    "Budgets",
+    "Chart of accounts",
+    "Company financials",
+    "1099 tax filings"
+  ],
+  "Maintenance": [
+    "Vendors",
+    "Work orders",
+    "Property inspections",
+    "Inventory and assets"
+  ],
+  "Tasks": [
+    "Incoming requests",
+    "My tasks",
+    "All tasks",
+    "Recurring tasks",
+    "All projects"
+  ],
+  "Communication": [
+    "Emails",
+    "Text messages",
+    "Mailings",
+    "Announcements",
+    "Mailing and email templates",
+    "Automated email settings",
+    "Resident Center settings",
+    "Public site"
+  ],
+  "Calendars": [
+    "Community calendar"
+  ],
+  "Files": [
+    "All files",
+    "eSignature documents"
+  ],
+  "Shortcuts": [
+    "Add lease",
+    "Receive tenant payment",
+    "Record owner contribution",
+    "Owner draw by check",
+    "Record check",
+    "Record deposit",
+    "Print checks",
+    "Collect management fees",
+    "Pay out management income accounts",
+    "Record bill",
+    "Pay bills by check",
+    "Add to do",
+    "Add resident request",
+    "Add rental owner request",
+    "Add contact request",
+    "Add work order",
+    "Income statement",
+    "Income statement detailed",
+    "Rental owner statement"
+  ],
+  "Settings": [
+    "Application settings",
+    "Custom fields",
+    "Workflows",
+    "Users",
+    "User roles",
+    "Account and billing",
+    "Add-on services",
+    "Import data",
+    "Export data"
+  ]
+}
