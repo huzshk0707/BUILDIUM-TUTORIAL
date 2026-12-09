@@ -1,0 +1,19 @@
+# Non-accounting chapter plan
+
+Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md). Use the [staff coverage map](staff-trial-coverage.md) to pick the next unverified functions. Lessons 1–9 stay in place and should be linked wherever that flow is already covered.
+
+| Order | Chapter | Sandbox finish check |
+| --- | --- | --- |
+| 10 | Dashboard, search, shortcuts, and property navigation | Find Cedar Court, open vacant Unit 1, return to the property list. |
+| 11 | Rentals records and record editing | Trace property → unit → lease → resident and find the owner. Add or edit an approved dummy record; verify role-specific detail tabs. |
+| 12 | Listing, prospect, applicant, and draft lease | Trace one vacant unit through an internal draft; stop before publishing, screening or requesting signatures. |
+| 13 | Lease lifecycle | Use disposable records to rehearse renewal, move-in and move-out; cover transfer only where available. |
+| 14 | Maintenance and vendors | Trace a training request to a completed work order. Inspect vendors, inspections and inventory/asset screens. |
+| 15 | Tasks, projects, and calendars | Trace a due date and assignee across the task, project and calendar views without notifying real contacts. |
+| 16 | Communication | Select a dummy recipient and property, attach harmless evidence, and preview a draft; document the send/publish boundary. |
+| 17 | Files and signatures | Upload and categorize a training sample and find it from its record. Preview eSignature entry points without starting a signature request. |
+| 18 | Staff, owner and resident views | Compare permissions in controlled role sessions; use [Lesson 8](../lessons/08-november-owner-packet.md) for owner packet delivery already verified. |
+| 19 | Reports, analytics, and settings | Map non-accounting reports, configuration defaults and restrictions. Preserve account settings. |
+| 20+ | Remaining functions and final practice | Add discoveries from the actual role, then rehearse a complete day using the verified workflows. |
+
+Numbers after Lesson 10 are provisional; split large chapters rather than crowding distinct workflows into one lesson. Keep exact control labels, before/after state, relevant empty and error states, and evidence links. A page landing does not verify rows, menus, permissions, or writes. Update coverage and open a PR after each coherent module. Do not merge without approval.
