@@ -6,7 +6,7 @@ Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md
 | --- | --- | --- |
 | 10 | Dashboard, search, shortcuts, and property navigation | Find Cedar Court, open vacant Unit 1, return to the property list. |
 | 11 | [Rentals records and record editing](../lessons/11-rentals-property-unit-lease-tenant-owner.md) | Verified property and unit description edits, the training lease and tenant path, and Cedar Court’s sole owner association. |
-| 12 | Listing, prospect, applicant, and draft lease | Trace one vacant unit through an internal draft; stop before publishing, screening or requesting signatures. |
+| 12 | [Listing, prospect, applicant, and unsigned lease review](../lessons/12-leasing-vacancy-to-unsigned-draft.md) | Verified unpublished listing edits and saved training records. Prepared the unsigned form; not saved because of the separate Applicant Center welcome-email warning. |
 | 13 | Lease lifecycle | Use disposable records to rehearse renewal, move-in and move-out; cover transfer only where available. |
 | 14 | Maintenance and vendors | Trace a training request to a completed work order. Inspect vendors, inspections and inventory/asset screens. |
 | 15 | Tasks, projects, and calendars | Trace a due date and assignee across the task, project and calendar views without notifying real contacts. |
