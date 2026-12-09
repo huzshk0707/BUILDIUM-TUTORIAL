@@ -44,4 +44,17 @@ The single-property packet does not include Cedar Court or **CC-201**. Check act
 
 [Recipient review before any send](../screenshots/owner-packet/14-share-review-not-sent.jpg)
 
+
+## 6. Verify delivery with a separate Cedar Court packet
+
+The original six-page packet remains a preview example and was **not shared**. This separate test used only **Cedar Court [TRAINING]** and **Packet Test Owner [TRAINING]**.
+
+1. In **Rentals → Rental owners → Add owner**, create the test owner with an authorized inbox you can open. Check only Cedar Court, then confirm **Properties (1)** on the new owner. On **Summary → Rental owner website → Send welcome email**, verify the test address and the **Rental Owner** role, then save. Use no tax ID or real owner information.
+2. In **Reports → Batched reports → Create → New → Rental properties**, select only Cedar Court. Add only **Rental owner statement** and set **Nov 1–30, 2026**. Skip attachments. Review one property and one report, choose **Consolidated PDFs**, and generate. In **Preview**, verify `Cedar Court [TRAINING].pdf`.
+3. Click **Share**. Select only the row for **Packet Test Owner [TRAINING] / Cedar Court [TRAINING] / Rental owner statement**. Select **Next**, retain the filename, and click **Share batched reports** once. Nothing was sent to the seeded owner.
+4. In the batch list, verify the **Shared** indicator. This test recorded **Dec 9, 2026 at 2:25 p.m.** in Buildium’s display. The approved inbox received both the owner-account invitation and the **View new shared reports!** notification. The notification directs the owner to the portal; the manager-side owner **Files** tab showed `Cedar Court [TRAINING].pdf` under **Shared Reports**.
+5. **Owner-side check remains unverified.** The manager-side **Sign in as user** control was disabled for this test owner. The matching PDF in the manager Files tab and the received email are evidence of sharing, not proof of what the owner can open. To complete the test, activate the test owner's account, sign in as that owner, open **Documents**, and verify and open the matching file. Keep the address, activation link, and credentials out of the public tutorial.
+
+[Selected test recipient](../screenshots/owner-delivery/recipient.jpg) · [Shared indicator in batch list](../screenshots/owner-delivery/shared.jpg) · [Matching PDF in manager-side owner Files](../screenshots/owner-delivery/owner-files.jpg)
+
 References: [Buildium's batch report availability](https://help.buildium.com/hc/s/article/Reports-available-for-batched-reporting) and [Rental Owner Statement](https://help.buildium.com/hc/s/article/Rental-owner-statement-1557494407490).
