@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Start here
 
+[Lesson 9: Reconcile a bank statement manually](lessons/09-manual-bank-reconciliation.md) includes a mock statement and a completed trial reconciliation with an outstanding check.
+
 [Lesson 8: Prepare and review a November owner packet](lessons/08-november-owner-packet.md) includes the verified six-page sample PDF.
 
 [Lesson 7: Check the November financial reports](lessons/07-november-financial-reports.md) ties the rent, repairs, cash and aging reports together.
