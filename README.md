@@ -1,6 +1,10 @@
 # Buildium training handbook
 Training handbook in progress. Each lesson states what was verified in the Buildium trial.
 
+## Non-accounting workflows
+
+[Lesson 10: Start at Dashboard and find a rental unit](lessons/10-dashboard-search-and-property-navigation.md) · [Staff trial coverage map](authoring/staff-trial-coverage.md) · [Chapter plan](authoring/non-accounting-chapter-plan.md)
+
 ## Start here
 
 [Lesson 9: Reconcile a bank statement manually](lessons/09-manual-bank-reconciliation.md) includes a mock statement and a completed trial reconciliation with an outstanding check.

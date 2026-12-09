@@ -1,0 +1,440 @@
+{
+  "source": "Signed-in Buildium staff trial, 2026-12-09",
+  "scope": "Observed navigation only. A route does not certify behavior or permission to submit.",
+  "sidebar": [
+    "Dashboard",
+    "Rentals",
+    "Leasing",
+    "Accounting",
+    "Maintenance",
+    "Tasks",
+    "Communication",
+    "Calendars",
+    "Files",
+    "Reports",
+    "Analytics Hub",
+    "Add-on services",
+    "Shortcuts"
+  ],
+  "footer": [
+    "Help & Support",
+    "Settings",
+    "Account"
+  ],
+  "menus": {
+    "Rentals": [
+      {
+        "label": "Properties",
+        "route": "/manager/app/properties",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Rent roll",
+        "route": "/manager/app/rentroll",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Tenants",
+        "route": "/manager/app/tenants",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Rental owners",
+        "route": "/manager/app/rentalowners",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Outstanding balances",
+        "route": "/manager/app/outstandingbalances/rentals",
+        "opens_new_tab": false
+      }
+    ],
+    "Leasing": [
+      {
+        "label": "Listings",
+        "route": "/manager/app/leasing/units/listed",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Pipeline",
+        "route": "/manager/app/rentalprospects/prospects/pipeline",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Prospects",
+        "route": "/manager/app/rentalprospects/prospects/list",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Applicants",
+        "route": "/manager/app/leasing/applicants",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Draft leases",
+        "route": "/manager/app/draft-leases/leases",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Lease renewals",
+        "route": "/manager/app/leasing/lease-management/renewals/not-started",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Leasing",
+        "route": "/manager/app/leasing/lease-management/leasing/move-outs",
+        "opens_new_tab": false
+      }
+    ],
+    "Accounting": [
+      {
+        "label": "Financials",
+        "route": "/manager/app/accounting/financials",
+        "opens_new_tab": false
+      },
+      {
+        "label": "General ledger",
+        "route": "/manager/app/accounting/generalLedger",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Banking",
+        "route": "/manager/app/banking",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Bills",
+        "route": "/manager/app/accounting/bills",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Recurring transactions",
+        "route": "/manager/app/accounting/recurring-transactions",
+        "opens_new_tab": false
+      },
+      {
+        "label": "EFT approvals",
+        "route": "/manager/app/accounting/outgoing-eft-requests",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Budgets",
+        "route": "/manager/app/accounting/budgets",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Chart of accounts",
+        "route": "/manager/app/accounting/chartOfAccounts",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Company financials",
+        "route": "/manager/app/company/Cash?netIncomePeriod=Current%20month",
+        "opens_new_tab": false
+      },
+      {
+        "label": "1099 tax filings",
+        "route": "/manager/app/taxfilings",
+        "opens_new_tab": false
+      }
+    ],
+    "Maintenance": [
+      {
+        "label": "Vendors",
+        "route": "/manager/app/maintenance/vendors",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Work orders",
+        "route": "/manager/app/maintenance/vendors/work-orders",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Property inspections",
+        "route": "/manager/app/integratedservices/inspections",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Inventory and assets",
+        "route": "/manager/app/inventory-assets",
+        "opens_new_tab": false
+      }
+    ],
+    "Tasks": [
+      {
+        "label": "Incoming requests",
+        "route": "/manager/app/tasks/list?searchOption=new",
+        "opens_new_tab": false
+      },
+      {
+        "label": "My tasks",
+        "route": "/manager/app/tasks/list?searchOption=me",
+        "opens_new_tab": false
+      },
+      {
+        "label": "All tasks",
+        "route": "/manager/app/tasks/list?searchOption=all",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Recurring tasks",
+        "route": "/manager/app/tasks/recurringTasks",
+        "opens_new_tab": false
+      },
+      {
+        "label": "All projects",
+        "route": "/manager/app/projects/in-progress",
+        "opens_new_tab": false
+      }
+    ],
+    "Communication": [
+      {
+        "label": "Emails",
+        "route": "/manager/app/communication/emails/list",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Text messages",
+        "route": "/manager/app/communication/sms-messages",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Mailings",
+        "route": "/manager/app/communication/mailings",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Announcements",
+        "route": "/manager/app/communication/announcements",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Mailing and email templates",
+        "route": "/manager/app/communication/mailing-email-templates",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Automated email settings",
+        "route": "/manager/app/communication/automated-email-templates",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Resident Center settings",
+        "route": "/manager/app/communication/resident-site/settings/pages/dashboard",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Public site",
+        "route": "/manager/app/publicsite",
+        "opens_new_tab": false
+      }
+    ],
+    "Calendars": [
+      {
+        "label": "Community calendar",
+        "route": "/manager/app/community-calendar",
+        "opens_new_tab": false
+      }
+    ],
+    "Files": [
+      {
+        "label": "All files",
+        "route": "/manager/app/files",
+        "opens_new_tab": false
+      },
+      {
+        "label": "eSignature documents",
+        "route": "/manager/app/settings/esignatures/documents",
+        "opens_new_tab": false
+      }
+    ],
+    "Shortcuts": [
+      {
+        "label": "Add lease",
+        "route": "/manager/app/draft-leases/add",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Receive tenant payment",
+        "route": "/manager/app/accounting/add-payment?propertyType=2",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Record owner contribution",
+        "route": "/manager/app/rentalowners?shortcut=OwnerContribution",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Owner draw by check",
+        "route": "/manager/app/accounting/owner-draw/check",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Record check",
+        "route": "/manager/app/banking?shortcut=Check",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Record deposit",
+        "route": "/manager/app/banking",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Print checks",
+        "route": "/manager/app/banking?shortcut=PrintChecks",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Collect management fees",
+        "route": "/manager/app/accounting/collect-management-fees",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Pay out management income accounts",
+        "route": "/manager/app/accounting/pay-out-management-income-accounts",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Record bill",
+        "route": "/manager/app/accounting/record-bill?quickMenu=true",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Pay bills by check",
+        "route": "/manager/app/accounting/pay-bills-by-check",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add to do",
+        "route": "/manager/app/tasks/add?taskTypeId=3",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add resident request",
+        "route": "/manager/app/tasks/add?taskTypeId=2",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add rental owner request",
+        "route": "/manager/app/tasks/add?taskTypeId=4",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add contact request",
+        "route": "/manager/app/tasks/add?taskTypeId=1",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add work order",
+        "route": "/manager/app/maintenance/vendors/work-orders/add",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Income statement",
+        "route": "/manager/app/reports/Financials/IncomeStatement",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Income statement detailed",
+        "route": "/manager/app/reports/Financials/IncomeStatementDetail",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Rental owner statement",
+        "route": "/manager/app/reports/Financials/OwnerStatementNewCalculation",
+        "opens_new_tab": false
+      }
+    ],
+    "Help & Support": [
+      {
+        "label": "Buildium Help Center",
+        "route": null,
+        "opens_new_tab": true
+      },
+      {
+        "label": "Buildium Help Hub New",
+        "route": null,
+        "opens_new_tab": false
+      },
+      {
+        "label": "Buildium Academy",
+        "route": null,
+        "opens_new_tab": false
+      },
+      {
+        "label": "Suggest a feature",
+        "route": null,
+        "opens_new_tab": false
+      },
+      {
+        "label": "Submit a support ticket",
+        "route": null,
+        "opens_new_tab": true
+      },
+      {
+        "label": "Check system status",
+        "route": null,
+        "opens_new_tab": true
+      }
+    ],
+    "Settings": [
+      {
+        "label": "Application settings",
+        "route": "/manager/app/settings/appSettings",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Custom fields",
+        "route": "/manager/app/settings/custom-fields",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Workflows",
+        "route": "/manager/app/workflows/settings",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Users",
+        "route": "/manager/app/settings/users/staff",
+        "opens_new_tab": false
+      },
+      {
+        "label": "User roles",
+        "route": "/manager/app/settings/user-roles",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Account and billing",
+        "route": "/manager/app/settings/account-billing",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Add-on services",
+        "route": "/manager/app/settings/addonservices",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Import data",
+        "route": "/manager/app/settings/imports",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Export data",
+        "route": "/manager/app/settings/exports",
+        "opens_new_tab": false
+      }
+    ],
+    "Account": [
+      {
+        "label": "My settings",
+        "route": "/manager/app/settings/my-settings/general",
+        "opens_new_tab": false
+      },
+      {
+        "label": "Sign out",
+        "route": null,
+        "opens_new_tab": false
+      }
+    ]
+  }
+}
