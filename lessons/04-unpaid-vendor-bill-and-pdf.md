@@ -26,24 +26,29 @@ In **Details**, check **MC-102**, the **11/25/2026** due date, and the **$75.00*
 
 ## Practice: Same vendor, two properties
 
-**Sandbox only.** The answer key below is expected, not a verified trial result. The original MC-102 walkthrough and its PDF above are verified. The Cedar Court entry and comparison screenshots are pending.
+**Verified in the Buildium trial.** At the November 30, 2026 cutoff, the original property showed **$75.00** in **1–30 Days**, Cedar Court showed **$90.00** in **31–60 Days**, and the two-property **Summary** showed **$165.00**. The vendor stayed the same across all three runs.
 
 ### Set up the comparison
 
 1. Keep **MC-102 ($75)** unpaid on the original sample property. Do not recreate it or change **MC-101 ($150)**, which was paid in [Lesson 6](06-paid-repair-bill-and-register.md).
-2. Create **Cedar Court [TRAINING]** with the description `Training sample property for Buildium accounting practice`. Use dummy address details only. If Cedar Court or CC-201 already exists, verify it rather than creating a duplicate.
-3. Reuse the same sample vendor. Record **CC-201** for **$90.00**, dated **10/10/2026** and due **10/20/2026**. Select **Cedar Court [TRAINING] → Property level → Repairs**. Enter the memo `[TRAINING] Door repair — aging and property-filter exercise`. Save once and leave the bill unpaid.
+2. In **Rentals → Properties → Add property**, create **Cedar Court [TRAINING]** using only dummy address and unit details and an existing sandbox operating account. The form starts with an address-based name; after entering the address, use the pencil next to the name to change it. On **Summary → Listing information → Edit**, set the description to `Training sample property for Buildium accounting practice`. The trial required a valid sample **Year built** to save this description. Leave the unit unlisted and do not add a real owner or bank account. If Cedar Court or CC-201 already exists, verify it rather than creating a duplicate.
+3. In **Accounting → Bills → Record bill**, reuse the same sample vendor. Record **CC-201** for **$90.00**, dated **10/10/2026** and due **10/20/2026**. In **Item details**, use **Cedar Court [TRAINING] → Property level → Repairs**. Change the unit from **1** if Buildium selects it automatically. Enter the memo `[TRAINING] Door repair — aging and property-filter exercise`. Set the exact reference after choosing the vendor and recheck it before selecting **Save & View**. Verify **$90.00 Remaining** and do not pay the bill.
+
+[Completed form](../screenshots/property-aging/bill-before.jpg) · [Saved bill](../screenshots/property-aging/bill-after.jpg)
 
 ### Change only the property filter
 
-Open **Unpaid bills by property**. Keep the vendor fixed and the **As of** date at **11/30/2026**. Run the report three times. In **Details**, use the invoice reference to verify each row before checking the aging column.
+1. Open **Unpaid bills by property**. Select the sample vendor and set **As of → Custom date → 11/30/2026**. Choose the original sample property and **Run report**. In **Details**, find **MC-102** in **1–30 Days**.
+2. Switch to **Cedar Court [TRAINING]** and **Run report** again. In **Details**, find **CC-201** in **31–60 Days**.
+3. The property picker replaces a single property selection when you choose another one. To report on exactly these two, open **Properties or company → Manage groups... → Add group**. Name it `November Aging [TRAINING]`, choose **Add properties**, check only the original sample property and Cedar Court, and select **Add**. Check **Make my group private** and select **Add group**. Use an existing exact-match group if already present.
+4. Select **< Go back**. The report reset the cutoff when returning from groups, so recheck the vendor and restore **11/30/2026**. Select **November Aging [TRAINING] (2 properties)** and **Run report**. Check both references in **Details**, then open **Summary** for the grand total.
 
-| Property selection | Expected training rows | Expected training total |
+| Property selection | Verified rows | Total |
 | --- | --- | ---: |
-| Original sample property only | MC-102: $75 in **1–30 Days** (5 days past due) | $75 |
-| Cedar Court only | CC-201: $90 in **31–60 Days** (41 days past due) | $90 |
-| Both practice properties | MC-102 in **1–30 Days** and CC-201 in **31–60 Days** | $165 |
+| [Original sample property only](../screenshots/property-aging/original.jpg) | MC-102: $75 in **1–30 Days** (5 days past due) | $75.00 |
+| [Cedar Court only](../screenshots/property-aging/cedar.jpg) | CC-201: $90 in **31–60 Days** (41 days past due) | $90.00 |
+| [Both practice properties, Summary](../screenshots/property-aging/both-summary.jpg) | $75 in **1–30 Days** and $90 in **31–60 Days** | $165.00 |
 
-If other seeded bills match, compare the two training rows rather than the report grand total. If CC-201 appears on the first run, check whether the property filter includes Cedar Court. MC-101 belongs in **Paid bills** and should not appear in any of these runs.
+If other seeded bills match in your own practice account, compare the training invoice rows rather than the grand total. If CC-201 appears on the first run, check the property selection. MC-101 belongs in **Paid bills** and did not appear in these runs.
 
 Continue with the [offline rent receipt and deposit](05-offline-rent-payment-and-deposit.md), [manual check](06-paid-repair-bill-and-register.md), [November financial reports](07-november-financial-reports.md), or [owner packet preview](08-november-owner-packet.md). Keep the owner packet limited to the original property.
