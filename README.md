@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 12: Leasing from vacancy to unsigned review](lessons/12-leasing-vacancy-to-unsigned-draft.md) covers listing preparation, the prospect and applicant records, and the Applicant Center email boundary.
+
 [Lesson 11: Edit rentals and trace related records](lessons/11-rentals-property-unit-lease-tenant-owner.md) covers property and unit descriptions, lease and tenant navigation, and the owner relationship.
 
 [Lesson 10: Start at Dashboard and find a rental unit](lessons/10-dashboard-search-and-property-navigation.md) · [Staff trial coverage map](authoring/staff-trial-coverage.md) · [Chapter plan](authoring/non-accounting-chapter-plan.md)
