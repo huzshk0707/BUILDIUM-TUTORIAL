@@ -5,7 +5,7 @@ Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md
 | Order | Chapter | Sandbox finish check |
 | --- | --- | --- |
 | 10 | Dashboard, search, shortcuts, and property navigation | Find Cedar Court, open vacant Unit 1, return to the property list. |
-| 11 | Rentals records and record editing | Trace property → unit → lease → resident and find the owner. Add or edit an approved dummy record; verify role-specific detail tabs. |
+| 11 | [Rentals records and record editing](../lessons/11-rentals-property-unit-lease-tenant-owner.md) | Verified property and unit description edits, the training lease and tenant path, and Cedar Court’s sole owner association. |
 | 12 | Listing, prospect, applicant, and draft lease | Trace one vacant unit through an internal draft; stop before publishing, screening or requesting signatures. |
 | 13 | Lease lifecycle | Use disposable records to rehearse renewal, move-in and move-out; cover transfer only where available. |
 | 14 | Maintenance and vendors | Trace a training request to a completed work order. Inspect vendors, inspections and inventory/asset screens. |
