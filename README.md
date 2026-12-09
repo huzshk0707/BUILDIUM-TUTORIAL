@@ -3,7 +3,9 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Start here
 
-**Practice-month lesson:** [Record and export the $75 unpaid repair bill](lessons/04-unpaid-vendor-bill-and-pdf.md). Then follow [the $750 offline receipt, deposit, and $450 aging balance](lessons/05-offline-rent-payment-and-deposit.md).
+**Practice-month lessons:** [Follow the $150 repair bill to the check and register](lessons/06-paid-repair-bill-and-register.md).
+
+ [Record and export the $75 unpaid repair bill](lessons/04-unpaid-vendor-bill-and-pdf.md). Then follow [the $750 offline receipt, deposit, and $450 aging balance](lessons/05-offline-rent-payment-and-deposit.md).
 
 [Report click-through: Rent Roll, Cash Flow, and Unpaid Bills](lessons/03-priority-report-click-through.md) covers the individual report filters and the earlier empty result.
 
@@ -40,6 +42,7 @@ Use a fictional lease with a $1,200 rent charge and a $750 offline payment. The 
 - [Buildium Academy](https://www.buildium.com/support/academy/)
 - [Buildium rental reports list](https://help.buildium.com/hc/s/article/Reports-available-for-batched-reporting)
 - [Buildium's guide to manual reconciliation](https://help.buildium.com/hc/s/article/Reconciling-a-bank-account-manually)
+
 
 
 
