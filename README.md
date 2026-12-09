@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Start here
 
+[Lesson 7: Check the November financial reports](lessons/07-november-financial-reports.md) ties the rent, repairs, cash and aging reports together.
+
 **Practice-month lessons:** [Follow the $150 repair bill to the check and register](lessons/06-paid-repair-bill-and-register.md).
 
  [Record and export the $75 unpaid repair bill](lessons/04-unpaid-vendor-bill-and-pdf.md). Then follow [the $750 offline receipt, deposit, and $450 aging balance](lessons/05-offline-rent-payment-and-deposit.md).
@@ -42,6 +44,7 @@ Use a fictional lease with a $1,200 rent charge and a $750 offline payment. The 
 - [Buildium Academy](https://www.buildium.com/support/academy/)
 - [Buildium rental reports list](https://help.buildium.com/hc/s/article/Reports-available-for-batched-reporting)
 - [Buildium's guide to manual reconciliation](https://help.buildium.com/hc/s/article/Reconciling-a-bank-account-manually)
+
 
 
 
