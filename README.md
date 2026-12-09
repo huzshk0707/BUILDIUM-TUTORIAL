@@ -3,7 +3,9 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Start here
 
-**Current priority:** [Report click-through: Rent Roll, Cash Flow, and Unpaid Bills](lessons/03-priority-report-click-through.md). Follow the $1,200 charge, $750 payment, and $450 balance in the next practice-month lessons.
+**Practice-month lesson:** [Record and export the $75 unpaid repair bill](lessons/04-unpaid-vendor-bill-and-pdf.md). Then follow the $1,200 charge, $750 payment, and $450 balance in the next lease-ledger lesson.
+
+[Report click-through: Rent Roll, Cash Flow, and Unpaid Bills](lessons/03-priority-report-click-through.md) covers the individual report filters and the earlier empty result.
 
 [Lesson 1: Find a lease and run Rent Roll](lessons/01-navigation-and-rent-roll.md) is verified in the trial. The modules below are planned unless marked verified. The [trial menu inventory](authoring/trial-menu-inventory.json) records submenu labels; it does not mark those actions as tested.
 [Lesson 2: Find the bank register and review reconciliation history](lessons/02-banking-and-reconciliation.md) covers read-only banking navigation.
@@ -38,4 +40,5 @@ Use a fictional lease with a $1,200 rent charge and a $750 offline payment. The 
 - [Buildium Academy](https://www.buildium.com/support/academy/)
 - [Buildium rental reports list](https://help.buildium.com/hc/s/article/Reports-available-for-batched-reporting)
 - [Buildium's guide to manual reconciliation](https://help.buildium.com/hc/s/article/Reconciling-a-bank-account-manually)
+
 
