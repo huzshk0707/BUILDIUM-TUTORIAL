@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 13: Lease lifecycle](lessons/13-lease-lifecycle.md) covers the six queues and form rehearsals for offers, move-out, and vacancy comments.
+
 [Lesson 12: Leasing from vacancy to unsigned review](lessons/12-leasing-vacancy-to-unsigned-draft.md) covers listing preparation, the prospect and applicant records, and the Applicant Center email boundary.
 
 [Lesson 11: Edit rentals and trace related records](lessons/11-rentals-property-unit-lease-tenant-owner.md) covers property and unit descriptions, lease and tenant navigation, and the owner relationship.
