@@ -47,4 +47,16 @@
 | Application → Manually enter application details | Acknowledgement dialog opened; no application was submitted. |
 | Add lease → Unsigned → Add approved applicant… | Lease heading changed and the applicant card was attached to an unsaved form. |
 
+## Follow-up: Save and reopen evidence
+
+**Status: pending approval.** The existing approved applicant is **Cedar Leasing [TRAINING]**, **Cedar Court [TRAINING]**, **Unit 1**. The reviewed lease is **Unsigned**, **Fixed**, **January 1 through December 31, 2027**. Leave the form unsaved. Do not use the earlier prospect's non-deliverable address for this test. Turning off the Resident Center welcome email does not authorize the separate Applicant Center email.
+
+After explicit approval for the possible Applicant Center welcome email to a verified controlled test address:
+
+1. Verify the same approved applicant, property, unit, dates, and **Unsigned** selection. Use **Save** once, not **Save and prepare eSignature**.
+2. Open **Leasing → Draft leases**. Find the saved row, reload, and reopen that same row without saving again.
+3. Capture the list row and the reopened applicant, property, unit, lease dates, and exact displayed status. Keep the lease unsigned and do not send a signature request or activate it.
+
+Do not claim the row or its displayed status was verified while the gate is pending. Hold data export for the collection pass after the remaining capture review.
+
 **Finish check:** Fiza can find the unit on **Unlisted units**, show the linked prospect request and the separate Approved training applicant, and explain why the lease review stops before Save. No listing was posted or syndicated, no screening or application email was triggered by an explicit send action, and no lease was saved, signed or activated.
