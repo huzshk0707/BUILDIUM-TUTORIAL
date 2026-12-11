@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 15: Maintenance intake and work-order setup](lessons/15-maintenance-request-and-work-order.md) documents the trial forms and notification boundaries. Save and closeout remain unverified.
+
 [Lesson 14: Create a property, add a unit, and verify a file](lessons/14-create-property-unit-and-verify-file.md) covers both saved records and a byte-verified download.
 
 [Lesson 13: Lease lifecycle](lessons/13-lease-lifecycle.md) covers the six queues and form rehearsals for offers, move-out, and vacancy comments.
