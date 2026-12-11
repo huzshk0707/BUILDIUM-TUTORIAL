@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 17: Email drafting and recipient review](lessons/17-email-draft-and-recipient-review.md) verifies an autosaved property draft and its attachment without sending.
+
 [Lesson 16: Tasks, projects, and calendar](lessons/16-task-project-and-calendar.md) distinguishes a saved deadline, project membership, and a resident event.
 
 [Lesson 15: Maintenance intake and work-order setup](lessons/15-maintenance-request-and-work-order.md) shows the saved request and one linked work order, both New after reload.
