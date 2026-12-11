@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 19: Staff, rental owner, and resident views](lessons/19-staff-owner-resident-views.md) compares navigation and real training records across three read-only role views.
+
 [Lesson 18: File sharing controls and eSignature entry points](lessons/18-file-permissions-and-esignatures.md) reviews the existing Juniper file and signature settings without sharing or starting a request.
 
 [Lesson 17: Email drafting and recipient review](lessons/17-email-draft-and-recipient-review.md) verifies an autosaved property draft and its attachment without sending.

@@ -13,7 +13,7 @@ Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md
 | 16 | [Tasks, projects, and calendar](../lessons/16-task-project-and-calendar.md) | Verified one saved To do and project link after reload. The Juniper Community calendar stayed empty; resident event not published. |
 | 17 | Communication | [Lesson 17](../lessons/17-email-draft-and-recipient-review.md) verifies property recipient selection, a rental attachment, and autosaved draft readback. No individual recipient, delivery, or publishing tested. |
 | 18 | Files and signatures | [Lesson 18](../lessons/18-file-permissions-and-esignatures.md) verifies category and portal audience controls, unchanged file readback, and eSignature entry points. No sharing or signature requests tested. |
-| 19 | Staff, owner and resident views | Compare permissions in controlled role sessions; use [Lesson 8](../lessons/08-november-owner-packet.md) for owner packet delivery already verified. |
+| 19 | Staff, owner and resident views | [Lesson 19](../lessons/19-staff-owner-resident-views.md) verifies all three views using the existing training tenant, resident history, and the Lesson 8 owner packet. |
 | 20 | Reports, analytics, and settings | Map non-accounting reports, configuration defaults and restrictions. Preserve account settings. |
 | 20+ | Remaining functions and final practice | Add discoveries from the actual role, then rehearse a complete day using the verified workflows. |
 

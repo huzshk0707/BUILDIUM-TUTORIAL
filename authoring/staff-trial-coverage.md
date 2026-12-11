@@ -157,3 +157,7 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 | Projects | Tasks → All projects → Create project → Add open tasks | One pre-existing task linked | Only TASK-016 remained on the fictional project's list after reload. | [Lesson 16](../lessons/16-task-project-and-calendar.md) | Verified in trial |
 | Calendars | Calendars → Community calendar | Property filter, December month view, Create event | Juniper's Dec 15 stayed empty; resident event form canceled. | [Lesson 16](../lessons/16-task-project-and-calendar.md) | Verified in trial |
 | Tasks | Create task and schedule event | Separate creation button | Visible but not used. No duplicate task or invitations created. | [Lesson 16](../lessons/16-task-project-and-calendar.md) | Visible only |
+
+### Lesson 19: controlled role views
+
+[Verified in trial](../lessons/19-staff-owner-resident-views.md): staff Dashboard and tenant Summary, staff-assisted Resident Center Home and TRAINING-05 Payments, and rental-owner Financials and Documents. The resident was Not invited; independent resident access was not tested. Switching to the owner ended the staff session. No invitations, payments, shared files, or settings changes were made.
