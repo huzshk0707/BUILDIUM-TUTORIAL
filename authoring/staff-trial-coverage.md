@@ -22,8 +22,8 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 | Staff shell | Bottom right | Drafts; Compose email | Visible communication controls; no new email drafted or sent in this module. | [Dashboard](../screenshots/dashboard-property-navigation/01-dashboard.png) | Visible only |
 | Reports | Reports → Individual reports | Individual reports | Report catalog and title search; Lesson 7 validates the selected financial reports. | [Lesson 3](../lessons/03-priority-report-click-through.md) | Already covered in Lesson 3 |
 | Reports | Reports → Batched reports | Batched reports | Generate, preview and controlled packet sharing. | [Lesson 8](../lessons/08-november-owner-packet.md) | Already covered in Lesson 8 |
-| Reports | Reports → Report settings | Report settings | Link visible from Reports; configuration options and saving untested. | — | Visible only |
-| Analytics | Analytics Hub | Upgrade to unlock data and insights! | Arrived at the Analytics Hub upgrade screen; underlying analytics not available in this trial. | — | Blocked in trial |
+| Reports | Reports → Report settings | Report settings | Prepared by account/custom choices and existing logo reviewed; no settings saved. | [Lesson 20](../lessons/20-open-tasks-report-settings-and-analytics.md) | Verified in trial |
+| Analytics | Analytics Hub | Upgrade to unlock data and insights! | Rechecked the upgrade screen; underlying analytics not available in this trial. | [Lesson 20](../lessons/20-open-tasks-report-settings-and-analytics.md) | Blocked in trial |
 | Add-ons | Add-on services | Upgrade account; Upgrade to Buildium Growth or Premium | Catalog page opened; no paid add-on started. | — | Verified in trial |
 | Rentals | Rentals → Properties | Properties | Opened property grid, its filter list, and a single-property result. | [Filtered list](../screenshots/dashboard-property-navigation/07-property-list.png) | Verified in trial |
 | Rentals | Rentals → Rent roll | Rent roll | Working lease list and property/unit links; distinct from the reports catalog. | [Lesson 1](../lessons/01-navigation-and-rent-roll.md) | Already covered in Lesson 1 |
@@ -161,3 +161,7 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 ### Lesson 19: controlled role views
 
 [Verified in trial](../lessons/19-staff-owner-resident-views.md): staff Dashboard and tenant Summary, staff-assisted Resident Center Home and TRAINING-05 Payments, and rental-owner Financials and Documents. The resident was Not invited; independent resident access was not tested. Switching to the owner ended the staff session. No invitations, payments, shared files, or settings changes were made.
+
+### Lesson 20: Open tasks and report controls
+
+[Verified in trial](../lessons/20-open-tasks-report-settings-and-analytics.md): Juniper Workshop, Last 90 Days, all open task statuses and both project scopes returned MAINT-015 and TASK-016. Report settings viewed without saving. Analytics Hub remained gated. Nothing exported.

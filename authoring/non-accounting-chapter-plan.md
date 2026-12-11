@@ -14,7 +14,7 @@ Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md
 | 17 | Communication | [Lesson 17](../lessons/17-email-draft-and-recipient-review.md) verifies property recipient selection, a rental attachment, and autosaved draft readback. No individual recipient, delivery, or publishing tested. |
 | 18 | Files and signatures | [Lesson 18](../lessons/18-file-permissions-and-esignatures.md) verifies category and portal audience controls, unchanged file readback, and eSignature entry points. No sharing or signature requests tested. |
 | 19 | Staff, owner and resident views | [Lesson 19](../lessons/19-staff-owner-resident-views.md) verifies all three views using the existing training tenant, resident history, and the Lesson 8 owner packet. |
-| 20 | Reports, analytics, and settings | Map non-accounting reports, configuration defaults and restrictions. Preserve account settings. |
+| 20 | Reports, analytics and settings | [Lesson 20](../lessons/20-open-tasks-report-settings-and-analytics.md) verifies two Juniper rows in Open tasks, reviews report settings without saving, and rechecks the Analytics Hub upgrade gate. |
 | 20+ | Remaining functions and final practice | Add discoveries from the actual role, then rehearse a complete day using the verified workflows. |
 
 Numbers after Lesson 10 are provisional; split large chapters rather than crowding distinct workflows into one lesson. Keep exact control labels, before/after state, relevant empty and error states, and evidence links. A page landing does not verify rows, menus, permissions, or writes. Update coverage and open a PR after each coherent module. Do not merge without approval.
