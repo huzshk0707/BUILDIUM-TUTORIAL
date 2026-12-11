@@ -3,6 +3,8 @@ Training handbook in progress. Each lesson states what was verified in the Build
 
 ## Non-accounting workflows
 
+[Lesson 14: Create a property, add a unit, and verify a file](lessons/14-create-property-unit-and-verify-file.md) covers both saved records and a byte-verified download.
+
 [Lesson 13: Lease lifecycle](lessons/13-lease-lifecycle.md) covers the six queues and form rehearsals for offers, move-out, and vacancy comments.
 
 [Lesson 12: Leasing from vacancy to unsigned review](lessons/12-leasing-vacancy-to-unsigned-draft.md) covers listing preparation, the prospect and applicant records, and the Applicant Center email boundary.
