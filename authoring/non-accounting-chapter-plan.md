@@ -10,7 +10,7 @@ Start with [Lesson 10](../lessons/10-dashboard-search-and-property-navigation.md
 | 13 | [Lease lifecycle: renewals, move-ins, move-outs, and vacancies](../lessons/13-lease-lifecycle.md) | Six trial queues and three review forms captured. No changes submitted. Use a disposable contact-free lease for future state-change and transfer exercises. |
 | 14 | [Property and unit creation; property file verification](../lessons/14-create-property-unit-and-verify-file.md) | Completed in the staff trial: one new property, two vacant units, and one internal file with byte-verified download. |
 | 15 | [Maintenance intake and work-order setup](../lessons/15-maintenance-request-and-work-order.md) | Saved one Juniper Unit 2 request and one linked order; both New after reload. All tasks shows the request; Incoming requests does not. Closeout is unverified. |
-| 16 | Tasks, projects, and calendars | Trace a due date and assignee across the task, project and calendar views without notifying real contacts. |
+| 16 | [Tasks, projects, and calendar](../lessons/16-task-project-and-calendar.md) | Verified one saved To do and project link after reload. The Juniper Community calendar stayed empty; resident event not published. |
 | 17 | Communication | Select a dummy recipient and property, attach harmless evidence, and preview a draft; document the send/publish boundary. |
 | 18 | Files and signatures | Extend the internal file workflow from Lesson 14 with category and permission review. Preview eSignature entry points without starting a signature request. |
 | 19 | Staff, owner and resident views | Compare permissions in controlled role sessions; use [Lesson 8](../lessons/08-november-owner-packet.md) for owner packet delivery already verified. |
