@@ -2,7 +2,7 @@
 
 **Goal:** Find the right queue, verify the property and tenant, and recognize the last safe review step before changing a lease.
 
-**Training records:** Use the existing fictional lease **TRAINING-05** to inspect renewal and move-out forms. Use the vacant **Cedar Court [TRAINING], Unit 1** for the vacancy exercise. Read the record name before opening any form. No renewal, move-in, move-out, transfer, listing, or offer was submitted in this walkthrough. The unsigned Cedar Court form from [Lesson 12](12-leasing-vacancy-to-unsigned-draft.md) was left unsaved; no welcome email was sent.
+**Training records:** Use the existing fictional lease **TRAINING-05** to inspect renewal and move-out forms. Use the vacant **Cedar Court [TRAINING], Unit 1** for the vacancy exercise. Read the record name before opening any form. No renewal, move-in, move-out, transfer, listing, or offer was submitted in this walkthrough. The Cedar Court draft was still unsaved during this walkthrough. A separate controlled test on December 11, 2026, saved and reopened one unsigned draft for Cedar Court, Unit 1. See the [verified save in Lesson 12](12-leasing-vacancy-to-unsigned-draft.md#follow-up-save-once-and-reopen-the-unsigned-draft). The lease was not executed, no signature request was sent, and Applicant Center welcome-email delivery was not verified.
 
 ## 1. Find an upcoming renewal
 
