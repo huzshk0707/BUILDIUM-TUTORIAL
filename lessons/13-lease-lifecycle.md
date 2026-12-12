@@ -59,3 +59,5 @@
 - **Which steps still need a disposable lease?** Saving and accepting an offer, completing a renewal, scheduling or completing an actual move-out and verifying the result, completing a move-in, and transferring a lease. Do not use TRAINING-05 for those changes; its ledger supports the accounting lessons.
 
 Further reading: [Buildium Lease Management](https://help.buildium.com/hc/s/article/Lease-Management) · [Buildium lease renewal process](https://help.buildium.com/hc/s/article/Announcement-New-Lease)
+
+**Next:** [Save an offer and verify the status without executing a renewal](13-renewal-offer-save-and-readback.md).
