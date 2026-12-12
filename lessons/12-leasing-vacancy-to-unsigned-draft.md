@@ -47,4 +47,21 @@
 | Application → Manually enter application details | Acknowledgement dialog opened; no application was submitted. |
 | Add lease → Unsigned → Add approved applicant… | Lease heading changed and the applicant card was attached to an unsaved form. |
 
-**Finish check:** Fiza can find the unit on **Unlisted units**, show the linked prospect request and the separate Approved training applicant, and explain why the lease review stops before Save. No listing was posted or syndicated, no screening or application email was triggered by an explicit send action, and no lease was saved, signed or activated.
+## Follow-up: Save once and reopen the unsigned draft
+
+**Verified in the training account:** **Cedar Leasing [TRAINING]**, **Cedar Court [TRAINING]**, **Unit 1**, **Fixed**, **January 1–December 31, 2027**. The saved row shows **eSignature Status: Not sent** and **Lease Status: Not executed**.
+
+1. Before creating a draft, filter **Leasing → Draft leases** to Cedar Court and verify no matching draft exists. This run found **0 matches**.
+2. The controlled test approved reusing the inbox from [Lesson 8](08-november-owner-packet.md). On the existing **Approved** applicant, **Edit applicant contact info → Save** prompted **Change email?** Buildium warned that this becomes the email used to log into Applicant Center. Apply only the verified controlled inbox to the existing training applicant. Do not reuse the earlier prospect’s non-deliverable address. The actual inbox address is redacted.
+3. Recreate the **Unsigned** form above, verify the picker shows **Approved applicant** and **Cedar Court [TRAINING] - 1**, select only that row, and click **Add tenant**. Verify the applicant card, dates and **Resident Center Welcome Email: off**. The separate possible Applicant Center email was approved for this controlled test. Click plain **Save** once, not **Save and prepare eSignature**.
+4. Buildium displayed **Draft lease created**. Open **Leasing → Draft leases**, reload, and reopen the one matching row. The linked applicant, Unit 1, and dates persisted. The summary showed **Draft lease** and no eSignature documents. No signature request was prepared or sent, and the lease was not executed. Applicant Center welcome-email delivery was not verified. No data was exported.
+
+![Cedar Court draft list before saving](../screenshots/leasing-draft-save/01-cedar-draft-list-before.png)
+![Applicant email change warning](../screenshots/leasing-draft-save/02-applicant-email-warning.png)
+![Approved applicant selected for Cedar Court Unit 1](../screenshots/leasing-draft-save/03-approved-applicant-selected.png)
+![Unsigned form with the approved applicant attached](../screenshots/leasing-draft-save/04-unsigned-lease-before-save.png)
+![Draft lease created after plain Save](../screenshots/leasing-draft-save/05-after-plain-save.png)
+![Draft leases after reload: Not sent and Not executed](../screenshots/leasing-draft-save/06-draft-list-after-reload.png)
+![Reopened draft summary showing Cedar Court Unit 1 and dates](../screenshots/leasing-draft-save/07-reopened-unsigned-draft.png)
+
+**Finish check:** Explain the difference between an unsigned draft that hasn't been saved and a saved draft whose eSignature status is **Not sent** and lease status is **Not executed**. Export is deferred until the remaining capture review is complete.
