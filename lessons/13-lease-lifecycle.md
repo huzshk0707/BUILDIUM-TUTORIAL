@@ -61,3 +61,5 @@
 Further reading: [Buildium Lease Management](https://help.buildium.com/hc/s/article/Lease-Management) · [Buildium lease renewal process](https://help.buildium.com/hc/s/article/Announcement-New-Lease)
 
 **Next:** [Save an offer and verify the status without executing a renewal](13-renewal-offer-save-and-readback.md).
+
+**Next:** [Read the populated Move ins and Move outs queues and inspect the Unit selector](13-move-in-out-and-transfer-review.md).

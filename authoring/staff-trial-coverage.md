@@ -175,3 +175,12 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 | Lease Summary readback | Original lease stayed Active on the same fixed term. No eSignature documents or executed renewal. | [Lease summary](../lessons/13-renewal-offer-save-and-readback.md#4-verify-the-lease-itself-still-has-its-original-term) |
 
 [Staff workflow handoff](staff-workflow-handoff.md). Data extraction remains deferred.
+
+### Lesson 13 follow-up: populated move-in and move-out queues
+
+| Workflow | Verified result | Evidence |
+| --- | --- | --- |
+| Leasing → Move ins | Juniper filter shows the incoming Unit 2 draft after reload: Jan 3, 2027 start and Dec 31, 2026 current lease end. Row actions and draft summary verified. | [Move ins](../lessons/13-move-in-out-and-transfer-review.md#2-find-the-incoming-draft-in-move-ins) |
+| Outgoing lease → Tenants → Move out | Final dialog requires a move-out date and warns about lease end and permanent policy deletion. Submitted once after explicit approval on a disposable record with no contact information or policies. | [Move-out review](../lessons/13-move-in-out-and-transfer-review.md#3-preview-the-move-out-and-get-approval-before-the-final-button) |
+| Leasing → Move outs; lease and unit readback | Notice given Dec 13; scheduled Dec 31; Comments and Next lease blank. Move ins showed updated move-out date. Outgoing lease Active, tenant Moving out, unit Occupied, incoming lease Draft. | [Queue and record comparison](../lessons/13-move-in-out-and-transfer-review.md#4-verify-the-populated-move-outs-row-and-compare-views) |
+| Outgoing lease Summary → Edit → Unit | Selector exposed Units 1 and 2. No dedicated Transfer action or separate transfer review seen. No selection or Save, so transfer effects are unverified. | [Unit selector](../lessons/13-move-in-out-and-transfer-review.md#5-inspect-unit-reassignment-without-moving-the-tenant) |
