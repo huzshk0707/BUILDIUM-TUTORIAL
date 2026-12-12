@@ -143,7 +143,7 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 | Leasing | Not Started → row menu → Record intent to move out | Move out tenants dialog | Read dates, final Move out button and insurance-deletion warning; canceled. | [Lesson 13](../lessons/13-lease-lifecycle.md) | Verified in trial |
 | Leasing | Lease management → Leasing → Move outs / Move ins | Separate dates, status and next lease | Opened both queues; Cedar Court had no matching leases. | [Lesson 13](../lessons/13-lease-lifecycle.md) | Verified in trial |
 | Leasing | Lease management → Leasing → Vacancies | Unlisted unit and Add comment | Opened, typed and canceled a practice comment. Readback showed Unit 1 still unlisted, no comment. | [Lesson 13](../lessons/13-lease-lifecycle.md) | Verified in trial |
-| Leasing | Renewal actions and lifecycle completion | Update offer status; Renew lease; final Move out | Visible controls only. Actual transition readback, move-in completion and transfer need a disposable lease. | [Lesson 13](../lessons/13-lease-lifecycle.md) | Visible only |
+| Leasing | Renewal execution and lifecycle completion | Renew lease; final Move out | Visible controls only. Execution, move-in completion and transfer were not tested. | [Lesson 13](../lessons/13-lease-lifecycle.md) | Visible only |
 | Rentals | Rentals → Properties → Add property → Create property | Multi-Family form, required address/account and initial Unit 1 | Saved fictional property; Summary readback. No rental owner, lease or bank connection added. | [Lesson 14](../lessons/14-create-property-unit-and-verify-file.md) | Verified in trial |
 | Rentals | Property → Units → Unit list → Add unit → Create unit | Required unit number, inherited address, vacant detail | Saved Unit 2 and verified both unit rows. | [Lesson 14](../lessons/14-create-property-unit-and-verify-file.md) | Verified in trial |
 | Files | Property → Files → Upload file → Browse → Save | Internal property file | One synthetic TXT file; Save and share not used. | [Lesson 14](../lessons/14-create-property-unit-and-verify-file.md) | Verified in trial |
@@ -165,3 +165,13 @@ Scope: the signed-in **staff trial** on December 9, 2026. This is the first app-
 ### Lesson 20: Open tasks and report controls
 
 [Verified in trial](../lessons/20-open-tasks-report-settings-and-analytics.md): Juniper Workshop, Last 90 Days, all open task statuses and both project scopes returned MAINT-015 and TASK-016. Report settings viewed without saving. Analytics Hub remained gated. Nothing exported.
+
+### Lesson 13 follow-up: renewal offer save and status
+
+| Workflow | Verified result | Evidence |
+| --- | --- | --- |
+| Not Started → Juniper Workshop → Generate offer → Save | Disposable Unit 1 lease; one Renewal offers row with Not sent after reload. No email or mailing. | [Offer save](../lessons/13-renewal-offer-save-and-readback.md#2-enter-fictional-terms-and-save-without-sending) |
+| Renewal offers → Update offer status → Accepted | Status persisted in Renewal offers after reload. Accepted offers had zero matches with all eSignature statuses included. | [Queue comparison](../lessons/13-renewal-offer-save-and-readback.md#3-update-the-internal-status-and-check-both-queues) |
+| Lease Summary readback | Original lease stayed Active on the same fixed term. No eSignature documents or executed renewal. | [Lease summary](../lessons/13-renewal-offer-save-and-readback.md#4-verify-the-lease-itself-still-has-its-original-term) |
+
+[Staff workflow handoff](staff-workflow-handoff.md). Data extraction remains deferred.
